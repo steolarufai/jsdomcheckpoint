@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shopping Cart - Test</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; max-width:800px; margin:24px auto; }
+    .cart-item { display:flex; gap:12px; align-items:center; padding:12px; border:1px solid #eee; margin-bottom:8px; }
+    .cart-item img { width:64px; height:64px; object-fit:cover }
+    .meta { flex:1 }
+    .controls { display:flex; gap:8px; align-items:center }
+    .price { font-weight:600 }
+    .quantity { min-width:36px; text-align:center }
+    button { padding:6px 8px; cursor:pointer }
+    .like { font-size:18px; color:#999 }
+    .like.liked { color:red }
+    #summary { margin-top:18px; text-align:right; font-size:18px }
+  </style>
+</head>
+<body>
+  <h1>Shopping Cart — Test Page</h1>
+
+  <div class="cart-item">
+    <img src="https://via.placeholder.com/64" alt="item">
+    <div class="meta">
+      <div class="title">Red T-shirt</div>
+      <div class="price" data-price="19.99">$19.99</div>
+    </div>
+    <div class="controls">
+      <button class="minus">-</button>
+      <div class="quantity" data-quantity="1">1</div>
+      <button class="plus">+</button>
+      <button class="delete">Delete</button>
+      <button class="like heart">❤</button>
+    </div>
+  </div>
+
+  <div class="cart-item">
+    <img src="https://via.placeholder.com/64" alt="item">
+    <div class="meta">
+      <div class="title">Blue Jeans</div>
+      <div class="price" data-price="49.50">$49.50</div>
+    </div>
+    <div class="controls">
+      <button class="minus">-</button>
+      <input class="quantity" type="number" value="2" min="0">
+      <button class="plus">+</button>
+      <button class="delete">Delete</button>
+      <button class="like heart">❤</button>
+    </div>
+  </div>
+
+  <div id="summary">
+    Total: <span id="total"></span>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
